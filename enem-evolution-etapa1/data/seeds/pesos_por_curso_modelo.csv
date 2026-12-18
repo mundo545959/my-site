@@ -1,0 +1,63 @@
+curso,perfil,peso_linguagens,peso_humanas,peso_natureza,peso_matematica,peso_redacao,fonte
+Administração,sociais_aplic,2,3,1,3,3,estimativa_padrao
+Agronomia,agrarias,2,2,3,3,2,estimativa_padrao
+Análise e Desenvolvimento de Sistemas,computacao,2,1,2,4,2,estimativa_padrao
+Arquitetura e Urbanismo,arquitetura,2,2,2,3,3,estimativa_padrao
+Artes Visuais,artes,4,3,1,1,3,estimativa_padrao
+Biblioteconomia,educacao,3,3,2,2,3,estimativa_padrao
+Biomedicina,saude_bio,2,2,4,2,2,estimativa_padrao
+Cinema e Audiovisual,letras_comunic,4,3,1,1,4,estimativa_padrao
+Ciência da Computação,computacao,2,1,2,4,2,estimativa_padrao
+Ciências Biológicas,saude_bio,2,2,4,2,2,estimativa_padrao
+Ciências Contábeis,sociais_aplic,2,3,1,3,3,estimativa_padrao
+Ciências Econômicas,sociais_aplic,2,3,1,3,3,estimativa_padrao
+Ciências Sociais,juridico_humanas,3,4,1,1,4,estimativa_padrao
+Comunicação Social,letras_comunic,4,3,1,1,4,estimativa_padrao
+Design,artes,4,3,1,1,3,estimativa_padrao
+Direito,juridico_humanas,3,4,1,1,4,estimativa_padrao
+Economia,sociais_aplic,2,3,1,3,3,estimativa_padrao
+Educação Física,saude_bio,2,2,4,2,2,estimativa_padrao
+Enfermagem,saude_bio,2,2,4,2,2,estimativa_padrao
+Engenharia Agrícola,agrarias,2,2,3,3,2,estimativa_padrao
+Engenharia Ambiental,exatas_eng,2,1,3,4,2,estimativa_padrao
+Engenharia Civil,exatas_eng,2,1,3,4,2,estimativa_padrao
+Engenharia Elétrica,exatas_eng,2,1,3,4,2,estimativa_padrao
+Engenharia Florestal,agrarias,2,2,3,3,2,estimativa_padrao
+Engenharia Mecânica,exatas_eng,2,1,3,4,2,estimativa_padrao
+Engenharia Química,exatas_eng,2,1,3,4,2,estimativa_padrao
+Engenharia da Computação,exatas_eng,2,1,3,4,2,estimativa_padrao
+Engenharia de Computação,exatas_eng,2,1,3,4,2,estimativa_padrao
+Engenharia de Produção,exatas_eng,2,1,3,4,2,estimativa_padrao
+Estatística,computacao,2,1,2,4,2,estimativa_padrao
+Farmácia,saude_bio,2,2,4,2,2,estimativa_padrao
+Filosofia,juridico_humanas,3,4,1,1,4,estimativa_padrao
+Fisioterapia,saude_bio,2,2,4,2,2,estimativa_padrao
+Fonoaudiologia,saude_bio,2,2,4,2,2,estimativa_padrao
+Física,natureza_pura,2,1,4,3,2,estimativa_padrao
+Geografia,juridico_humanas,3,4,1,1,4,estimativa_padrao
+Geologia,natureza_pura,2,1,4,3,2,estimativa_padrao
+Gestão Pública,sociais_aplic,2,3,1,3,3,estimativa_padrao
+História,juridico_humanas,3,4,1,1,4,estimativa_padrao
+Jornalismo,letras_comunic,4,3,1,1,4,estimativa_padrao
+Letras,letras_comunic,4,3,1,1,4,estimativa_padrao
+Matemática,computacao,2,1,2,4,2,estimativa_padrao
+Medicina,medicina,2,2,4,2,3,estimativa_padrao
+Medicina Veterinária,saude_bio,2,2,4,2,2,estimativa_padrao
+Meteorologia,natureza_pura,2,1,4,3,2,estimativa_padrao
+Moda,artes,4,3,1,1,3,estimativa_padrao
+Música,artes,4,3,1,1,3,estimativa_padrao
+Nutrição,saude_bio,2,2,4,2,2,estimativa_padrao
+Oceanografia,natureza_pura,2,1,4,3,2,estimativa_padrao
+Odontologia,saude_bio,2,2,4,2,2,estimativa_padrao
+Pedagogia,educacao,3,3,2,2,3,estimativa_padrao
+Psicologia,saude_bio,2,2,4,2,2,estimativa_padrao
+Publicidade e Propaganda,letras_comunic,4,3,1,1,4,estimativa_padrao
+Química,natureza_pura,2,1,4,3,2,estimativa_padrao
+Relações Internacionais,juridico_humanas,3,4,1,1,4,estimativa_padrao
+Serviço Social,educacao,3,3,2,2,3,estimativa_padrao
+Sistemas de Informação,computacao,2,1,2,4,2,estimativa_padrao
+Teatro,artes,4,3,1,1,3,estimativa_padrao
+Terapia Ocupacional,saude_bio,2,2,4,2,2,estimativa_padrao
+Turismo,sociais_aplic,2,3,1,3,3,estimativa_padrao
+Urbanismo,arquitetura,2,2,2,3,3,estimativa_padrao
+Zootecnia,agrarias,2,2,3,3,2,estimativa_padrao
